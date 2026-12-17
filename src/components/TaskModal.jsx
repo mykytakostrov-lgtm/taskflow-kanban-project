@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import styles from '../styles/TaskFlow.module.css';
 
 export default function TaskModal({ initialData, onClose, onSubmit }) {
@@ -10,7 +10,7 @@ export default function TaskModal({ initialData, onClose, onSubmit }) {
     initialData?.assignee || 'Костров Микита (Lead / Core)'
   );
   const [tag, setTag] = useState(initialData?.tag || 'Розробка');
-  const [dueDate, setDueDate] = useState(initialData?.dueDate || '2026-04-20');
+  const [dueDate, setDueDate] = useState(initialData?.dueDate || '2026-12-20');
   const [error, setError] = useState('');
 
   const handleSubmit = (event) => {
@@ -130,11 +130,7 @@ export default function TaskModal({ initialData, onClose, onSubmit }) {
           </label>
 
           <footer className={styles.modalFooter}>
-            <button
-              type="button"
-              className={styles.modalSecondaryBtn}
-              onClick={onClose}
-            >
+            <button type="button" className={styles.modalSecondaryBtn} onClick={onClose}>
               Скасувати
             </button>
             <button type="submit" className={styles.primaryBtn}>

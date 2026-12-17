@@ -1,5 +1,5 @@
 /* ==========================================================================
-   TaskFlow.module.css — Модульні стилі веб-застосунку TaskFlow MVP
+   TaskFlow.module.css - Модульні стилі веб-застосунку TaskFlow MVP
    ========================================================================== */
 
 .pageLayout {
@@ -19,7 +19,7 @@
   padding: 18px 24px;
   border-radius: 10px;
   margin-bottom: 20px;
-  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+  box-shadow: 0 10px 25px rgb(37 99 235 / 20%);
 }
 
 .brandTitle {
@@ -53,9 +53,9 @@
 }
 
 .secondaryBtn {
-  background-color: rgba(255, 255, 255, 0.18);
+  background-color: rgb(255 255 255 / 18%);
   color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  border: 1px solid rgb(255 255 255 / 35%);
   padding: 10px 14px;
   border-radius: 6px;
   cursor: pointer;
@@ -213,7 +213,7 @@
   border-radius: 8px;
   padding: 14px;
   border: 1px solid #cbd5e1;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 2px 6px rgb(15 23 42 / 6%);
 }
 
 .cardTopRow {
@@ -306,7 +306,7 @@
 .modalBackdrop {
   position: fixed;
   inset: 0;
-  background-color: rgba(15, 23, 42, 0.65);
+  background-color: rgb(15 23 42 / 65%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -402,10 +402,11 @@
   background-color: #e2e8f0;
 }
 
-@media (max-width: 900px) {
+@media (width <= 900px) {
   .boardColumns {
     grid-template-columns: 1fr;
   }
+
   .statsGrid {
     grid-template-columns: repeat(2, 1fr);
   }
