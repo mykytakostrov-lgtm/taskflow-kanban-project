@@ -2,7 +2,7 @@
   "name": "taskflow-kanban-project",
   "private": true,
   "version": "0.1.0",
-  "description": "TaskFlow — Веб-застосунок для керування навчальними та командними проєктами (Kanban-дошка та трекер завдань)",
+  "description": "TaskFlow - Веб-застосунок для керування навчальними та командними проєктами (Kanban-дошка та трекер завдань)",
   "type": "module",
   "scripts": {
     "dev": "vite",

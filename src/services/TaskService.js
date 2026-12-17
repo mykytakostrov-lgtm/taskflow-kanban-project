@@ -1,5 +1,5 @@
 /**
- * TaskService.js — Сервіс роботи з даними задач та сховищем LocalStorage
+ * TaskService.js - Сервіс роботи з даними задач та сховищем LocalStorage
  * Практична робота №5 (Розробка MVP «TaskFlow»)
  */
 
@@ -15,13 +15,14 @@ export const INITIAL_TASKS = [
   {
     id: 'task-101',
     title: 'Скласти специфікацію вимог PRD для MVP',
-    description: 'Описати цільову аудиторію, функціональні вимоги FR-1..FR-8 та User Stories.',
+    description:
+      'Описати цільову аудиторію, функціональні вимоги FR-1..FR-8 та User Stories.',
     status: 'done',
     priority: 'high',
     assignee: 'Костров Микита (Lead / Core)',
     tag: 'Документація',
-    dueDate: '2026-04-10',
-    createdAt: '2026-04-01T09:00:00.000Z',
+    dueDate: '2026-12-10',
+    createdAt: '2026-12-01T09:00:00.000Z',
   },
   {
     id: 'task-102',
@@ -31,30 +32,32 @@ export const INITIAL_TASKS = [
     priority: 'high',
     assignee: 'Костров Микита (UI / React)',
     tag: 'UI / React',
-    dueDate: '2026-04-12',
-    createdAt: '2026-04-02T11:30:00.000Z',
+    dueDate: '2026-12-12',
+    createdAt: '2026-12-02T11:30:00.000Z',
   },
   {
     id: 'task-103',
     title: 'Інтегрувати TaskService з LocalStorage та фільтрами',
-    description: 'Забезпечити збереження стану між сесіями та пошук за назвою і пріоритетом.',
+    description:
+      'Забезпечити збереження стану між сесіями та пошук за назвою і пріоритетом.',
     status: 'in_progress',
     priority: 'high',
     assignee: 'Костров Микита (Storage / QA)',
     tag: 'Архітектура',
-    dueDate: '2026-04-14',
-    createdAt: '2026-04-03T14:15:00.000Z',
+    dueDate: '2026-12-14',
+    createdAt: '2026-12-03T14:15:00.000Z',
   },
   {
     id: 'task-104',
     title: 'Додати панель аналітики прогресу StatsPanel',
-    description: 'Розрахунок відсотка завершених задач та візуальна шкала прогресу спринту.',
+    description:
+      'Розрахунок відсотка завершених задач та візуальна шкала прогресу спринту.',
     status: 'in_progress',
     priority: 'medium',
     assignee: 'Костров Микита (Storage / QA)',
     tag: 'Аналітика',
-    dueDate: '2026-04-15',
-    createdAt: '2026-04-04T10:00:00.000Z',
+    dueDate: '2026-12-15',
+    createdAt: '2026-12-04T10:00:00.000Z',
   },
   {
     id: 'task-105',
@@ -64,8 +67,8 @@ export const INITIAL_TASKS = [
     priority: 'medium',
     assignee: 'Костров Микита (Lead / Core)',
     tag: 'QA Тестування',
-    dueDate: '2026-04-18',
-    createdAt: '2026-04-05T16:00:00.000Z',
+    dueDate: '2026-12-18',
+    createdAt: '2026-12-05T16:00:00.000Z',
   },
 ];
 
@@ -102,7 +105,7 @@ export const TaskService = {
       priority: payload.priority || 'medium',
       assignee: payload.assignee || 'Не призначено',
       tag: payload.tag?.trim() || 'Загальне',
-      dueDate: payload.dueDate || '2026-04-20',
+      dueDate: payload.dueDate || '2026-12-20',
       createdAt: new Date().toISOString(),
     };
     const updated = [newTask, ...tasks];

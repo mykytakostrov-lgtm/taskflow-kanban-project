@@ -1,4 +1,3 @@
-import React from 'react';
 import styles from '../styles/TaskFlow.module.css';
 
 export default function FilterBar({ filters, assignees, onChange }) {

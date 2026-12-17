@@ -1,4 +1,3 @@
-import React from 'react';
 import styles from '../styles/TaskFlow.module.css';
 
 const PRIORITY_LABELS = {
@@ -12,8 +11,8 @@ export default function TaskCard({ task, onStatusChange, onEdit, onDelete }) {
     task.priority === 'high'
       ? styles.badgeHigh
       : task.priority === 'medium'
-      ? styles.badgeMedium
-      : styles.badgeLow;
+        ? styles.badgeMedium
+        : styles.badgeLow;
 
   return (
     <article className={styles.taskCard}>
@@ -25,9 +24,7 @@ export default function TaskCard({ task, onStatusChange, onEdit, onDelete }) {
       </div>
 
       <h3 className={styles.taskTitle}>{task.title}</h3>
-      {task.description && (
-        <p className={styles.taskDescription}>{task.description}</p>
-      )}
+      {task.description && <p className={styles.taskDescription}>{task.description}</p>}
 
       <div className={styles.taskMeta}>
         <span>👤 {task.assignee}</span>
