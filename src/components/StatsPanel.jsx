@@ -1,4 +1,3 @@
-import React from 'react';
 import styles from '../styles/TaskFlow.module.css';
 
 export default function StatsPanel({ tasks }) {
@@ -6,7 +5,9 @@ export default function StatsPanel({ tasks }) {
   const todoCount = tasks.filter((t) => t.status === 'todo').length;
   const inProgressCount = tasks.filter((t) => t.status === 'in_progress').length;
   const doneCount = tasks.filter((t) => t.status === 'done').length;
-  const highPriorityCount = tasks.filter((t) => t.priority === 'high' && t.status !== 'done').length;
+  const highPriorityCount = tasks.filter(
+    (t) => t.priority === 'high' && t.status !== 'done'
+  ).length;
   const completionRate = total > 0 ? Math.round((doneCount / total) * 100) : 0;
 
   return (

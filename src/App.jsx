@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import { useState, useMemo } from 'react';
 import { TaskService, COLUMNS } from './services/TaskService';
 import StatsPanel from './components/StatsPanel';
 import FilterBar from './components/FilterBar';
@@ -82,18 +82,10 @@ export default function App() {
           </p>
         </div>
         <div className={styles.headerActions}>
-          <button
-            type="button"
-            className={styles.secondaryBtn}
-            onClick={handleResetDemo}
-          >
+          <button type="button" className={styles.secondaryBtn} onClick={handleResetDemo}>
             Скинути демо-дані
           </button>
-          <button
-            type="button"
-            className={styles.primaryBtn}
-            onClick={handleOpenCreate}
-          >
+          <button type="button" className={styles.primaryBtn} onClick={handleOpenCreate}>
             + Нова задача
           </button>
         </div>
@@ -101,11 +93,7 @@ export default function App() {
 
       <StatsPanel tasks={tasks} />
 
-      <FilterBar
-        filters={filters}
-        assignees={assignees}
-        onChange={setFilters}
-      />
+      <FilterBar filters={filters} assignees={assignees} onChange={setFilters} />
 
       <KanbanBoard
         columns={COLUMNS}
